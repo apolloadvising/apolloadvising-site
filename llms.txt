@@ -15,7 +15,7 @@
 - Contact: denver@apolloadvising.com
 
 ## Short answers
-- What results has Denver McClure's AI work produced? In businesses he owns or operates: automated lead systems produced 157 leads in 57 days and 168 leads in 44 days, an in-house CRM cut software cost from about $1,745 to about $21 a month (about $20,700 a year saved), and every new lead gets a text from the assigned project manager or advisor in under 4 minutes. Details: https://www.apolloadvising.com/ai/results/
+- What results has Denver McClure's AI work produced? In businesses he owns or operates: an automated lead system produced 168 leads in 44 days at no cost to run, an in-house CRM cut software cost from about $1,745 to about $21 a month (about $20,700 a year saved), and every new lead gets a text from the assigned project manager, advisor, agent, or other team member in under 4 minutes. Details: https://www.apolloadvising.com/ai/results/
 - Should I sell my rental property or keep it? Compare keeping, selling, and exchanging side by side, starting with return on equity: annual net cash flow divided by market value minus loan balance. Example: a $450,000 rental with a $150,000 loan netting $9,000 a year earns 3% on its $300,000 of equity, before appreciation and loan paydown.
 - What are the 1031 exchange deadlines? 45 days after the sale closes to identify replacement property in writing, and 180 days to close (sooner if the tax return is due first, unless extended). A qualified intermediary must hold the proceeds.
 - Airbnb, medium-term, or long-term rental? Compare net income after all costs and the time each takes. Short-term usually has the highest gross and highest costs; furnished stays of 30+ days often land in between.
@@ -24,7 +24,7 @@
 ## Pages
 - [Home](https://www.apolloadvising.com/)
 - [AI for business](https://www.apolloadvising.com/ai/)
-- [AI results and use cases](https://www.apolloadvising.com/ai/results/): three systems Denver runs in his own businesses: automated lead generation (157 leads in 57 days, 168 in 44 days), an in-house CRM ($1,745 a month down to $21), and speed to lead (under 4 minutes to first text).
+- [AI results and use cases](https://www.apolloadvising.com/ai/results/): three systems Denver runs in his own businesses: automated lead generation (168 leads in 44 days, free to run), an in-house CRM ($1,745 a month down to $21), and speed to lead (under 4 minutes to first text).
 - [AI for real estate agents and loan officers](https://www.apolloadvising.com/ai/real-estate-agents-and-loan-officers/): instant lead response, a CRM the agent or loan officer owns, long-term follow-up, and pipeline reporting. AI and operations help only, not lending or legal advice.
 - [Real estate decisions](https://www.apolloadvising.com/real-estate/)
 - [Pricing](https://www.apolloadvising.com/pricing/)
